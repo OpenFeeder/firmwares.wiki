@@ -1,0 +1,3 @@
+Welcome to the OpenFeeder project wiki!
+
+This project should enable the implementation of an autonomous birds food distribution system, including an identification of each individual by their RFID chips (125 kHz technology) and a parametric distribution according to individuals and time slots. All data is saved on a removable memory media, in order to process in a second time the frequenting of the feeder.
